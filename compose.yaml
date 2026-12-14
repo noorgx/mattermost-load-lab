@@ -1,0 +1,87 @@
+# Mattermost Team Edition + Postgres under test, with Prometheus/Grafana watching the app, the database and the containers.
+name: mmlab
+x-limits: &limits
+  # Fixed resources so runs are comparable: the system under test gets 2 CPUs / 2 GB, Postgres 2 CPUs / 1 GB.
+  restart: unless-stopped
+
+services:
+  postgres:
+    <<: *limits
+    image: postgres:17.12-alpine
+    environment:
+      POSTGRES_USER: mmuser
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-mm-local-only}
+      POSTGRES_DB: mattermost
+    command: ["postgres", "-c", "shared_preload_libraries=pg_stat_statements", "-c", "pg_stat_statements.track=all",
+              "-c", "max_connections=${PG_MAX_CONNECTIONS:-200}", "-c", "shared_buffers=${PG_SHARED_BUFFERS:-128MB}"]
+    volumes: [pgdata:/var/lib/postgresql/data, './monitoring/postgres/init.sql:/docker-entrypoint-initdb.d/init.sql:ro']
+    deploy: { resources: { limits: { cpus: '2', memory: 1G } } }
+    healthcheck: { test: ['CMD', 'pg_isready', '-U', 'mmuser', '-d', 'mattermost'], interval: 3s, retries: 30 }
+
+  mattermost:
+    <<: *limits
+    image: mattermost/mattermost-team-edition:12.2.0
+    depends_on: { postgres: { condition: service_healthy } }
+    ports: ['8065:8065']
+    environment:
+      MM_SQLSETTINGS_DRIVERNAME: postgres
+      MM_SQLSETTINGS_DATASOURCE: postgres://mmuser:${POSTGRES_PASSWORD:-mm-local-only}@postgres:5432/mattermost?sslmode=disable&connect_timeout=10
+      MM_SQLSETTINGS_MAXOPENCONNS: ${MM_MAX_OPEN_CONNS:-100}
+      MM_SQLSETTINGS_MAXIDLECONNS: ${MM_MAX_IDLE_CONNS:-20}
+      MM_SERVICESETTINGS_SITEURL: http://localhost:8065
+      MM_SERVICESETTINGS_ENABLELOCALMODE: 'true'
+      MM_SERVICESETTINGS_ENABLEUSERACCESSTOKENS: 'true'
+      MM_TEAMSETTINGS_MAXUSERSPERTEAM: '10000'
+      MM_TEAMSETTINGS_ENABLEOPENSERVER: 'true'
+      MM_RATELIMITSETTINGS_ENABLE: ${MM_RATE_LIMIT:-false}
+      MM_LOGSETTINGS_CONSOLELEVEL: WARN
+      MM_LOGSETTINGS_ENABLEFILE: 'false'
+      MM_EMAILSETTINGS_SENDEMAILNOTIFICATIONS: 'false'
+      MM_PLUGINSETTINGS_ENABLE: 'false'
+    volumes: [mmdata:/mattermost/data]
+    deploy: { resources: { limits: { cpus: '2', memory: 2G } } }
+    healthcheck: { test: ['CMD', 'mmctl', '--local', 'system', 'status'], interval: 5s, retries: 40, start_period: 20s }
+
+  postgres-exporter:
+    <<: *limits
+    image: prometheuscommunity/postgres-exporter:v0.21.1
+    environment:
+      DATA_SOURCE_NAME: postgresql://mmuser:${POSTGRES_PASSWORD:-mm-local-only}@postgres:5432/mattermost?sslmode=disable
+    command: ['--collector.stat_statements']
+    depends_on: { postgres: { condition: service_healthy } }
+
+  cadvisor:
+    <<: *limits
+    image: ghcr.io/google/cadvisor:v0.61.1
+    privileged: true
+    command: ['--docker_only=true', '--housekeeping_interval=5s', '--store_container_labels=false', '--whitelisted_container_labels=com.docker.compose.service']
+    volumes:
+      - /:/rootfs:ro
+      - /var/run:/var/run:ro
+      - /sys:/sys:ro
+      - /var/lib/docker/:/var/lib/docker:ro
+
+  prometheus:
+    <<: *limits
+    image: prom/prometheus:v3.17.0
+    command: ['--config.file=/etc/prometheus/prometheus.yml', '--web.enable-remote-write-receiver', '--storage.tsdb.retention.time=7d']
+    volumes: ['./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro', 'prom:/prometheus']
+    ports: ['9090:9090']
+
+  grafana:
+    <<: *limits
+    image: grafana/grafana:13.2.8
+    environment:
+      GF_AUTH_ANONYMOUS_ENABLED: 'true'
+      GF_AUTH_ANONYMOUS_ORG_ROLE: Viewer
+      GF_SECURITY_ADMIN_PASSWORD: ${GRAFANA_ADMIN_PASSWORD:-grafana-local-only}
+    volumes:
+      - ./monitoring/grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./monitoring/grafana/dashboards:/var/lib/grafana/dashboards:ro
+    ports: ['3001:3000']
+    depends_on: [prometheus]
+
+volumes:
+  pgdata:
+  mmdata:
+  prom:
