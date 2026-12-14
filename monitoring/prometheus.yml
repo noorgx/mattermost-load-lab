@@ -1,0 +1,12 @@
+global:
+  scrape_interval: 5s
+  evaluation_interval: 5s
+scrape_configs:
+# Mattermost's own /metrics needs an Enterprise license (404 on Team Edition), see docs/adr/0002.
+  - job_name: postgres
+    # Table statistics cost ~128 ms per scrape (5% of DB time at 5 s); 15 s is enough for minute-level analysis.
+    scrape_interval: 15s
+    static_configs: [{ targets: ['postgres-exporter:9187'] }]
+  - job_name: cadvisor
+    static_configs: [{ targets: ['cadvisor:8080'] }]
+# k6 pushes its metrics here with -o experimental-prometheus-rw (remote-write receiver enabled).
