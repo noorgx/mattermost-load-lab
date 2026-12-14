@@ -1,0 +1,316 @@
+time="2026-12-14T14:10:06Z" level=warning msg="Insufficient VUs, reached 600 active VUs and cannot initialize more" executor=ramping-arrival-rate scenario=read
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+time="2026-12-14T14:12:15Z" level=warning msg="setTimeout 7 was stopped because the VU iteration was interrupted"
+
+
+  █ THRESHOLDS 
+
+    http_req_duration{name:create_post}
+    ✗ 'p(95)<300' p(95)=3.14s
+    ✗ 'p(99)<800' p(99)=4.24s
+
+    http_req_duration{name:get_posts}
+    ✗ 'p(95)<300' p(95)=3.05s
+
+    http_req_duration{name:unreads}
+    ✗ 'p(95)<300' p(95)=603.54ms
+
+    http_req_failed
+    ✓ 'rate<0.2' rate=0.00%
+
+      {scenario:post}
+      ✓ 'rate<0.01' rate=0.00%
+
+      {scenario:read}
+      ✓ 'rate<0.01' rate=0.00%
+
+    ws_connect_failed
+    ✓ 'rate<0.01' rate=0.00%
+
+    ws_delivery_ms
+    ✗ 'p(95)<500' p(95)=2.41s
+
+
+  █ TOTAL RESULTS 
+
+    checks_total.......: 97141   226.744334/s
+    checks_succeeded...: 100.00% 97141 out of 97141
+    checks_failed......: 0.00%   0 out of 97141
+
+    ✓ posts 200
+    ✓ unreads 200
+    ✓ post 201
+
+    HTTP
+    http_req_duration..............: avg=742.58ms p(50)=340.21ms p(95)=2.61s    p(99)=3.66s  max=9.15s  
+      { expected_response:true }...: avg=742.58ms p(50)=340.21ms p(95)=2.61s    p(99)=3.66s  max=9.15s  
+      { name:create_post }.........: avg=1.27s    p(50)=1.11s    p(95)=3.14s    p(99)=4.24s  max=9.15s  
+      { name:get_posts }...........: avg=1.06s    p(50)=625.23ms p(95)=3.05s    p(99)=3.97s  max=7.15s  
+      { name:unreads }.............: avg=165.39ms p(50)=92.78ms  p(95)=603.54ms p(99)=1.07s  max=2.41s  
+    http_req_failed................: 0.00%   0 out of 134431
+      { scenario:post }............: 0.00%   0 out of 23041
+      { scenario:read }............: 0.00%   0 out of 111150
+    http_reqs......................: 134431  313.785812/s
+
+    EXECUTION
+    dropped_iterations.............: 10168   23.733917/s
+    iteration_duration.............: avg=3.02s    p(50)=1.17s    p(95)=5.1s     p(99)=1m0s   max=1m0s   
+    iterations.....................: 61531   143.624274/s
+    vus............................: 240     min=0           max=1251
+    vus_max........................: 1279    min=340         max=1279
+
+    NETWORK
+    data_received..................: 2.6 GB  6.1 MB/s
+    data_sent......................: 33 MB   76 kB/s
+
+    WEBSOCKET
+    ws_connect_failed..............: 0.00%   0 out of 1442
+    ws_connecting..................: avg=3.82ms   p(50)=1.18ms   p(95)=13.38ms  p(99)=32.1ms max=33.61ms
+    ws_delivery_ms.................: avg=911.76ms p(50)=708ms    p(95)=2.41s    p(99)=3.67s  max=10.2s  
+    ws_messages_delivered..........: 1400978 3270.131291/s
+    ws_msgs_received...............: 1499864 3500.948764/s
+    ws_msgs_sent...................: 3120    7.282634/s
+    ws_session_duration............: avg=59.93s   p(50)=1m0s     p(95)=1m0s     p(99)=1m0s   max=1m0s   
+    ws_sessions....................: 1680    3.921418/s
+
+
+
+time="2026-12-14T14:12:15Z" level=error msg="thresholds on metrics 'http_req_duration{name:create_post}, http_req_duration{name:get_posts}, http_req_duration{name:unreads}, ws_delivery_ms' have been crossed"

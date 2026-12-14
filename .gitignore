@@ -1,0 +1,7 @@
+seed/users.json
+jmeter/users.csv
+jmeter/out/
+.venv/
+__pycache__/
+*.log
+.env

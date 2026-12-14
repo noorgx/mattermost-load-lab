@@ -1,0 +1,78 @@
+name: slo-gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      profile:
+        description: k6 profile (ci, load, stress)
+        default: ci
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  slo-gate:
+    # Fails the build when a k6 threshold (docs/slo.md) breaks: k6 exits 99.
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Start Mattermost (tuned) + monitoring
+        run: docker compose -f compose.yaml -f compose.tuned.yaml up -d --wait --wait-timeout 300
+      - name: Admin user and seed data (240 users, 20 channels, 4,000 posts)
+        run: |
+          docker compose exec -T mattermost mmctl --local user create --email sysadmin@example.test --username sysadmin \
+            --password 'Sysadmin-local-only1!' --system-admin
+          cd seed && MM_URL=http://localhost:8065 uv run --frozen python seed.py
+      - name: k6 ${{ inputs.profile || 'ci' }} profile (SLO thresholds)
+        run: scripts/k6.sh "${{ inputs.profile || 'ci' }}" ci-run
+      - name: Locust (same REST mix, 1 min)
+        if: success() || failure()
+        run: |
+          docker run --rm --network mmlab_default -v "$PWD:/work" -w /work -e SEED_FILE=/work/seed/users.json \
+            locustio/locust:2.48.0 -f locust/locustfile.py --headless -u 30 -r 10 -t 1m --host http://mattermost:8065 \
+            --csv results/locust --only-summary
+      - name: JMeter (same REST mix, 1 min)
+        if: success() || failure()
+        run: |
+          python3 jmeter/users_csv.py seed/users.json jmeter/users.csv && mkdir -p jmeter/out
+          docker build -q -t mmlab-jmeter jmeter
+          docker run --rm --network mmlab_default -v "$PWD/jmeter:/work" mmlab-jmeter -n -t mattermost.jmx \
+            -Jhost=mattermost -Jthreads=30 -Jrampup=10 -Jduration=60 -Jusers=users.csv -l out/results.jtl -e -o out/report
+          python3 - <<'PY'
+          import csv
+          rows = list(csv.DictReader(open("jmeter/out/results.jtl")))
+          bad = sum(r["success"] != "true" for r in rows)
+          print(f"JMeter samples {len(rows)}, errors {bad}")
+          raise SystemExit(1 if bad / max(len(rows), 1) > 0.01 else 0)
+          PY
+      - name: Summary
+        if: always()
+        run: |
+          { echo '```'; grep -E "✓|✗|http_reqs\.|ws_delivery_ms\." results/ci-run.txt || true; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: load-results
+          path: |
+            results
+            jmeter/out
+      - name: Container stats on failure
+        if: failure()
+        run: docker stats --no-stream; docker compose logs --tail 50 mattermost
+
+  config:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Compose files and Prometheus config are valid
+        run: |
+          docker compose -f compose.yaml -f compose.tuned.yaml config -q
+          docker run --rm -v "$PWD/monitoring:/m" --entrypoint promtool prom/prometheus:v3.17.0 check config /m/prometheus.yml
+      - name: Dashboard JSON parses
+        run: python3 -c "import json; json.load(open('monitoring/grafana/dashboards/mattermost-load.json'))"
