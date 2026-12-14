@@ -34,7 +34,7 @@ jobs:
       - name: Locust (same REST mix, 1 min)
         if: success() || failure()
         run: |
-          docker run --rm --network mmlab_default -v "$PWD:/work" -w /work -e SEED_FILE=/work/seed/users.json \
+          docker run --rm --user "$(id -u):$(id -g)" --network mmlab_default -v "$PWD:/work" -w /work -e SEED_FILE=/work/seed/users.json \
             locustio/locust:2.48.0 -f locust/locustfile.py --headless -u 30 -r 10 -t 1m --host http://mattermost:8065 \
             --csv results/locust --only-summary
       - name: JMeter (same REST mix, 1 min)
