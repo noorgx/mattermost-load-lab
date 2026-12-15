@@ -33,6 +33,14 @@ Full analysis: [docs/bottleneck-report.md](docs/bottleneck-report.md).
 | s5 | ~840 | 463 ms | 17 ms |
 | s6 | ~1,120 | 2.5 s | 1.2 s |
 
+## Screenshots
+Grafana panels are the real runs behind the Results table, picked with the "Test run" variable.
+
+| | |
+|---|---|
+| ![Channel](docs/screenshots/01-channel-under-load.png) **Mattermost under load:** k6 users posting into a seeded channel, seen live by a websocket client | ![Pool 100](docs/screenshots/02-stress-pool100.png) **Stress, pool 100:** Postgres (yellow) pinned at 2 cores, 100% throttled, send p95 2.5 s |
+| ![Pool 20](docs/screenshots/03-stress-pool20.png) **Stress, pool 20:** same hardware, latency flat until the last stage | ![Soak](docs/screenshots/04-soak-30min.png) **Soak, 30 min:** send p95 13 ms flat, delivery p95 9 ms, app memory flat |
+
 ## SLOs (k6 thresholds, [docs/slo.md](docs/slo.md))
 
 | SLO | Target |
