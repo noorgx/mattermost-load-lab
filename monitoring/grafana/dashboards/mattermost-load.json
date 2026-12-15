@@ -66,7 +66,7 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "sum by (name) (rate(k6_http_reqs_total{name!=\"login\"}[30s]))",
+          "expr": "sum by (name) (rate(k6_http_reqs_total{name!=\"login\",testid=~\"$testid\"}[30s]))",
           "legendFormat": "{{name}}"
         }
       ]
@@ -111,7 +111,7 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "max by (name) (k6_http_req_duration_p95{name!=\"login\"})",
+          "expr": "max by (name) (k6_http_req_duration_p95{name!=\"login\",testid=~\"$testid\"})",
           "legendFormat": "{{name}}"
         }
       ]
@@ -156,12 +156,12 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "max(k6_ws_delivery_ms_p95)",
+          "expr": "max(k6_ws_delivery_ms_p95{testid=~\"$testid\"})",
           "legendFormat": "p95"
         },
         {
           "refId": "B",
-          "expr": "max(k6_ws_delivery_ms_p99)",
+          "expr": "max(k6_ws_delivery_ms_p99{testid=~\"$testid\"})",
           "legendFormat": "p99"
         }
       ]
@@ -206,12 +206,12 @@
       "targets": [
         {
           "refId": "A",
-          "expr": "sum(rate(k6_http_reqs_total{expected_response=\"false\"}[30s]))",
+          "expr": "sum(rate(k6_http_reqs_total{expected_response=\"false\",testid=~\"$testid\"}[30s]))",
           "legendFormat": "failed req/s"
         },
         {
           "refId": "B",
-          "expr": "sum(k6_vus)",
+          "expr": "sum(k6_vus{testid=~\"$testid\"})",
           "legendFormat": "VUs"
         }
       ]
@@ -517,5 +517,32 @@
         }
       ]
     }
-  ]
+  ],
+  "templating": {
+    "list": [
+      {
+        "name": "testid",
+        "label": "Test run",
+        "type": "query",
+        "query": {
+          "query": "label_values(k6_vus, testid)",
+          "refId": "testid"
+        },
+        "definition": "label_values(k6_vus, testid)",
+        "refresh": 2,
+        "includeAll": true,
+        "allValue": ".*",
+        "multi": false,
+        "current": {
+          "text": "All",
+          "value": "$__all"
+        },
+        "sort": 0,
+        "datasource": {
+          "type": "prometheus",
+          "uid": "prometheus"
+        }
+      }
+    ]
+  }
 }
