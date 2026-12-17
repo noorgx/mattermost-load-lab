@@ -1,0 +1,4 @@
+01-channel-under-load.png: "Mattermost under load: k6 users posting into a seeded channel, seen live by a websocket client"
+02-stress-pool100.png: "Stress, pool 100: Postgres (yellow) pinned at 2 cores, 100% throttled, send p95 2.5 s"
+03-stress-pool20.png: "Stress, pool 20: same hardware, latency flat until the last stage"
+04-soak-30min.png: "Soak, 30 min: send p95 13 ms flat, delivery p95 9 ms, app memory flat"
